@@ -1,5 +1,7 @@
 # Target-Dependent Sentiment Analysis of News
 
+[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/yashshukla864/final-major-project)
+
 Comparison of three kinds of text representation for target-dependent sentiment classification on news: sparse TF-IDF features, static Word2Vec embeddings, and fine-tuned BERT and RoBERTa. 20 models are trained and scored on the same split of the NewsMTSC dataset.
 
 Built as a B.Tech major project at the Department of Information Technology, IIIT Bhopal.
@@ -142,7 +144,7 @@ requirements.txt
 
 The notebook was run on Kaggle, which is the simplest way to reproduce it.
 
-1. Create a Kaggle notebook from `notebooks/major_project.ipynb` and turn on a GPU and internet access.
+1. Open the [Kaggle notebook](https://www.kaggle.com/code/yashshukla864/final-major-project) (or create one from `notebooks/major_project.ipynb`) and turn on a GPU and internet access.
 2. Add two datasets: the NewsMTSC files (`train.jsonl`, `devtest_rw.jsonl`) and `all-the-news-2-1.csv`. See [`data/README.md`](data/README.md).
 3. Run all cells. The three transformers take the longest, RoBERTa-large most of all.
 4. Outputs are written to `/kaggle/working/outputs` and zipped at the end.
