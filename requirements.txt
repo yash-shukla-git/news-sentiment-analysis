@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+gensim
+torch>=2.0
+transformers>=4.40
+matplotlib
+seaborn
